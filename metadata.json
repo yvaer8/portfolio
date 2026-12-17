@@ -1,0 +1,6 @@
+{
+  "name": "팜투라이프 | 부스트앤밸런스",
+  "description": "의성의 건강한 자연과 청년의 진심이 만나 탄생한 프리미엄 웰니스 라이프, 부스트앤밸런스(Boost & Balance) 및 팜투라이프(Farm to Life) 공식 웹사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
